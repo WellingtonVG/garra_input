@@ -1,0 +1,15 @@
+c:\dev\garra_input\GarraInputMonitor\bin\Release\net8.0-windows\GarraInputMonitor.exe
+c:\dev\garra_input\GarraInputMonitor\bin\Release\net8.0-windows\GarraInputMonitor.deps.json
+c:\dev\garra_input\GarraInputMonitor\bin\Release\net8.0-windows\GarraInputMonitor.runtimeconfig.json
+c:\dev\garra_input\GarraInputMonitor\bin\Release\net8.0-windows\GarraInputMonitor.dll
+c:\dev\garra_input\GarraInputMonitor\bin\Release\net8.0-windows\GarraInputMonitor.pdb
+c:\dev\garra_input\GarraInputMonitor\bin\Release\net8.0-windows\Nefarius.ViGEm.Client.dll
+c:\dev\garra_input\GarraInputMonitor\obj\Release\net8.0-windows\GarraInputMonitor.csproj.AssemblyReference.cache
+c:\dev\garra_input\GarraInputMonitor\obj\Release\net8.0-windows\GarraInputMonitor.GeneratedMSBuildEditorConfig.editorconfig
+c:\dev\garra_input\GarraInputMonitor\obj\Release\net8.0-windows\GarraInputMonitor.csproj.CoreCompileInputs.cache
+c:\dev\garra_input\GarraInputMonitor\obj\Release\net8.0-windows\GarraInp.F9BA4AC6.Up2Date
+c:\dev\garra_input\GarraInputMonitor\obj\Release\net8.0-windows\GarraInputMonitor.dll
+c:\dev\garra_input\GarraInputMonitor\obj\Release\net8.0-windows\refint\GarraInputMonitor.dll
+c:\dev\garra_input\GarraInputMonitor\obj\Release\net8.0-windows\GarraInputMonitor.pdb
+c:\dev\garra_input\GarraInputMonitor\obj\Release\net8.0-windows\GarraInputMonitor.genruntimeconfig.cache
+c:\dev\garra_input\GarraInputMonitor\obj\Release\net8.0-windows\ref\GarraInputMonitor.dll
